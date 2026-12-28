@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ONE World. ONE Story.</title>
+<!-- Social icons: Font Awesome Free 6.7.2, CC BY 4.0 -->
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="True stories from around the world, told as short films. Watch the story of Hachiko, then share your own.">
+<meta property="og:title" content="ONE World. ONE Story.">
+<meta property="og:description" content="True stories from around the world, told as short films.">
+<meta property="og:image" content="https://oneworldonestory.com/media/share.jpg">
+<meta property="og:url" content="https://oneworldonestory.com/">
+<link rel="icon" href="media/icon.png">
+<meta property="og:type" content="website">
+<style>
+@font-face{font-family:"DM Serif Display";src:url(fonts/dm-serif.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Figtree;src:url(fonts/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
+:root{color-scheme:dark;--bg:#1b1613;--ink:#f7f1e8;--soft:#cbbfb0;--gold:#ffbe46;--line:#3b2e25}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.06;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,5vw,50px)}p{margin:0;max-width:62ch}img,video{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:4px}
+.band{padding:clamp(48px,7vw,96px) max(5vw,20px)}.in{max-width:1160px;margin:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 24px;border-radius:999px;border:2px solid var(--gold);background:var(--gold);color:#1a1108;font:600 17px Figtree,system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.btn.o{background:none;color:inherit;border-color:currentColor}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:relative;min-height:min(780px,96svh);display:flex;flex-direction:column;overflow:hidden}
+header .pic{position:absolute;right:0;top:0;height:100%;width:56%;object-fit:cover;object-position:50% 28%;-webkit-mask:linear-gradient(90deg,transparent,#000 38%),linear-gradient(#000 78%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,transparent,#000 38%),linear-gradient(#000 78%,transparent);mask-composite:intersect}
+nav{position:relative;display:flex;gap:4px 24px;align-items:center;padding:14px max(5vw,20px)}
+nav img{width:230px;margin:0 auto 0 -10px}nav a{min-height:44px;display:flex;align-items:center;text-decoration:none}nav a:hover{text-decoration:underline}
+.hero{position:relative;flex:1;display:flex;flex-direction:column;justify-content:center;gap:22px;padding:24px max(5vw,20px) 64px;width:min(100%,720px)}
+.hero h1{font-size:clamp(40px,6vw,64px)}.hero p{font-size:19px;max-width:34ch;color:var(--soft)}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+@media(max-width:700px){header{min-height:min(760px,94svh)}header .pic{width:100%;height:78%;object-position:50% 20%;-webkit-mask:linear-gradient(transparent 14%,#000 30%,#000 56%,transparent);mask:linear-gradient(transparent 14%,#000 30%,#000 56%,transparent)}
+nav{padding-top:8px}nav img{width:158px}header .pic{top:24px}.hero .btn{padding:10px 16px;font-size:16px}nav a.m{display:none}.hero{justify-content:flex-end;padding-bottom:40px;gap:16px}.hero h1{font-size:42px;text-shadow:0 2px 18px var(--bg)}.hero p{color:var(--ink);text-shadow:0 1px 12px var(--bg)}}
+</style>
+<header>
+<img class="pic" src="media/hero.jpg" alt="An old cream-coloured Akita dog looking out into falling snow" width="720" height="1280">
+<nav aria-label="Main"><img src="media/logo-top.webp" width="708" height="540" alt="ONE World. ONE Story. One World. Countless Stories. One Human Family."><a class="m" href="#hachiko">Stories</a><a class="m" href="#about">About</a><a href="#share">Share your story</a></nav>
+<div class="hero">
+<h1>True stories from one shared world</h1>
+<p>People, places and moments worth remembering, told as short films.</p>
+<div class="row"><a class="btn" href="#hachiko">Watch Hachiko’s story</a><a class="btn o" href="#share">Share yours</a></div>
+</div>
+</header>
+
+<style>
+#hachiko{background:var(--bg)}
+.film{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:clamp(28px,6vw,84px);align-items:center}
+.film video{width:100%;aspect-ratio:9/16;background:#000;border-radius:14px}
+.txt{display:grid;gap:20px;justify-items:start}.txt>p{color:var(--soft)}
+.cap{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.cap button{min-height:44px;padding:6px 18px;border-radius:999px;border:1px solid var(--soft);background:none;color:var(--ink);font:600 16px Figtree,system-ui,sans-serif;cursor:pointer}.cap button[aria-pressed=true]{background:var(--ink);color:#1a1108;border-color:var(--ink)}
+dl{margin:0;width:100%;border-top:1px solid var(--line)}dl div{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}dt{color:var(--gold);font-weight:600}dd{margin:0}
+.txt small{font-size:14px;line-height:1.5;color:var(--soft)}
+@media(max-width:700px){.film{grid-template-columns:minmax(0,1fr)}.film video{max-width:400px;margin:auto}dl div{grid-template-columns:7.4em minmax(0,1fr)}}
+</style>
+<section class="band" id="hachiko"><div class="in film">
+<video id="film" controls playsinline preload="none" poster="media/hachiko-poster.jpg" src="media/hachiko-en.mp4" aria-label="Hachiko film, 75 seconds"></video>
+<div class="txt">
+<h2>The dog who kept coming back</h2>
+<p>Hachi met his owner at Shibuya Station every evening. When Professor Hidesaburo Ueno died, Hachi kept returning to the station for almost ten years.</p>
+<div class="cap" role="group" aria-label="Caption language"><span>Captions</span><button type="button" data-v="en" aria-pressed="true">English</button><button type="button" data-v="ar" aria-pressed="false" lang="ar">العربية</button></div>
+<dl>
+<div><dt>1924</dt><dd>A puppy arrives in Tokyo by train.</dd></div>
+<div><dt>21 May 1925</dt><dd>The professor dies suddenly at work.</dd></div>
+<div><dt>1934</dt><dd>A statue is raised in Hachi’s honor. He is there to see it.</dd></div>
+<div><dt>March 1935</dt><dd>Hachi dies.</dd></div>
+</dl>
+<small>A true story, dramatized with AI visuals and a synthetic narrator. Sources: <a href="https://www.nippon.com/en/japan-glances/jg00137/hachiko-the-faithful-dog.html">nippon.com</a> and the <a href="https://www.u-tokyo.ac.jp/focus/en/features/z1304_00280.html">University of Tokyo</a>.</small>
+</div></div></section>
+
+<style>.film.r{grid-template-columns:minmax(0,1fr) minmax(0,360px)}@media(max-width:700px){.film.r{grid-template-columns:minmax(0,1fr)}.film.r video{order:-1}}</style>
+<section class="band" id="kelimutu"><div class="in film r">
+<div class="txt">
+<h2>One volcano, three lakes, three colors</h2>
+<p>At the top of Kelimutu, on Flores Island in Indonesia, three crater lakes sit side by side. Each one changes color on its own. In 2016, the lakes changed color six times.</p>
+<p>Local people say departed souls rest here.</p>
+<small>A 3D artistic recreation. Color changes: NASA Earth Observatory.</small>
+</div>
+<video controls playsinline preload="none" poster="media/kelimutu-poster.jpg" src="media/kelimutu.mp4" aria-label="Kelimutu film, 24 seconds"></video>
+</div></section>
+
+<style>
+#share{background:var(--gold);color:#1a1108}
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,6vw,84px)}
+.two>div{display:grid;gap:18px;align-content:start}
+form{display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr))}form>*{grid-column:1/-1}form .h{grid-column:auto}
+label{display:grid;gap:6px;font-weight:600}
+input,textarea{width:100%;min-height:48px;padding:11px 14px;border:2px solid #1a1108;border-radius:10px;background:#fff8ea;color:#1a1108;font:17px/1.5 Figtree,system-ui,sans-serif}textarea{min-height:170px;resize:vertical}
+#share .btn{background:#1a1108;border-color:#1a1108;color:#fff8ea}#share .btn.o{background:none;color:#1a1108}#share :focus-visible{outline-color:#1a1108}
+.mail{font-weight:600;overflow-wrap:anywhere}#msg{min-height:1.6em}
+@media(max-width:700px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="share"><div class="in two">
+<div>
+<h2>Every country has a story we haven’t heard</h2>
+<p>Tell us about a person, an animal or a place you can’t forget. A few honest lines are enough, in any language.</p>
+<p>We will always ask you before we publish anything.</p>
+<p>Prefer to write directly?<br><a class="mail" href="mailto:info@oneworldonestory.com">info@oneworldonestory.com</a></p>
+</div>
+<form id="f">
+<label class="h" for="who">Your name<input id="who" autocomplete="name"></label>
+<label class="h" for="where">Your country<input id="where" autocomplete="country-name"></label>
+<label for="story">Your story<textarea id="story" required></textarea></label>
+<div class="row"><button class="btn">Open in email</button><button class="btn o" type="button" id="copy">Copy text</button></div>
+<div id="msg" role="status">Your email app opens with the story written. You press send.</div>
+</form>
+</div></section>
+
+<style>
+.end{background:url(media/cloud-tl.webp) left top/min(58vw,760px) auto no-repeat,url(media/cloud-br.webp) right bottom/min(120vw,1100px) auto no-repeat,var(--bg)}.soc{display:flex;gap:14px}.soc a{width:60px;height:60px;border-radius:50%;background:var(--gold);display:grid;place-items:center;transition:background .2s}.soc a:hover{background:#fff}.soc svg{width:28px;height:28px;fill:#1a1108}#about .two{align-items:center;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}#about img{width:100%;max-width:560px;margin:auto}
+footer{padding:22px max(5vw,20px);color:var(--soft);font-size:15px}
+footer .in{display:flex;flex-wrap:wrap;gap:6px 26px;align-items:center}footer a{min-height:44px;display:flex;align-items:center}footer span{margin-right:auto}
+@media(max-width:700px){#about .two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="end"><section class="band" id="about"><div class="in two">
+<img src="media/logo.webp" width="1000" height="1000" alt="ONE World. ONE Story. One World. Countless Stories. One Human Family." loading="lazy">
+<div>
+<h2>Why we tell them</h2>
+<p>ONE World. ONE Story. connects people through real stories from every part of the world. We check the facts, name our sources, and say so when a scene is recreated.</p>
+<p>New stories appear first on our pages. Follow us:</p>
+<div class="soc"><a href="https://www.facebook.com/1680938398435391" aria-label="Facebook" title="Facebook"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><path d="M80 299.3V512H196V299.3h86.5l18-97.8H196V166.9c0-51.7 20.3-71.5 72.7-71.5c16.3 0 29.4 .4 37 1.2V7.9C291.4 4 256.4 0 236.2 0C129.3 0 80 50.5 80 159.4v42.1H14v97.8H80z"/></svg></a><a href="https://www.instagram.com/oneworld.onestory/" aria-label="Instagram" title="Instagram"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg></a><a href="https://www.tiktok.com/@oneworld.onestory" aria-label="TikTok" title="TikTok"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path d="M448,209.91a210.06,210.06,0,0,1-122.77-39.25V349.38A162.55,162.55,0,1,1,185,188.31V278.2a74.62,74.62,0,1,0,52.23,71.18V0l88,0a121.18,121.18,0,0,0,1.86,22.17h0A122.18,122.18,0,0,0,381,102.39a121.43,121.43,0,0,0,67,20.14Z"/></svg></a></div>
+</div></div></section>
+<footer><div class="in"><span>© 2026 ONE World. ONE Story.</span><a href="mailto:info@oneworldonestory.com">info@oneworldonestory.com</a></div></footer></div>
+
+<script>
+{
+const $=i=>document.getElementById(i),film=$('film'),bs=document.querySelectorAll('.cap button'),vs=document.querySelectorAll('video');
+bs.forEach(b=>b.onclick=()=>{
+  if(b.getAttribute('aria-pressed')==='true')return;
+  const t=film.currentTime,go=!film.paused;bs.forEach(x=>x.setAttribute('aria-pressed',x===b));
+  film.src='media/hachiko-'+b.dataset.v+'.mp4';
+  if(t>0||go){film.addEventListener('loadedmetadata',()=>{film.currentTime=t;if(go)film.play().catch(()=>{})},{once:true});film.load()}
+});
+vs.forEach(v=>v.onplay=()=>vs.forEach(o=>o!==v&&o.pause()));
+const text=()=>$('story').value.trim()+'\n\nName: '+($('who').value.trim()||'-')+'\nCountry: '+($('where').value.trim()||'-');
+$('f').onsubmit=e=>{e.preventDefault();location.href='mailto:info@oneworldonestory.com?subject='+encodeURIComponent('My story')+'&body='+encodeURIComponent(text());$('msg').textContent='If no email app opened, press Copy text and send it to info@oneworldonestory.com.'};
+$('copy').onclick=async()=>{if(!$('story').value.trim()){$('story').focus();$('msg').textContent='Write your story first.';return}
+  try{await navigator.clipboard.writeText(text());$('msg').textContent='Copied. Send it to info@oneworldonestory.com.'}catch{$('story').select();$('msg').textContent='Copying was blocked. The text is selected, so copy it by hand.'}};
+}
+</script>
+</body>
+</html>
